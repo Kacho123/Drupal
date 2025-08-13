@@ -1,0 +1,31 @@
+# Drupal core temporary files
+web/sites/default/files/
+web/sites/simpletest/
+web/private/
+web/tmp/
+
+# Composer vendor directory
+web/vendor/
+
+# Node.js / frontend builds (agar use ho)
+node_modules/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Backup / dump files you may want to ignore (optional)
+# drupal_backup.sql
