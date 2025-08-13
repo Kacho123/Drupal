@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  web:
+    image: drupal:11-php8.3-apache
+    container_name: drupal_web3
+    ports:
+      - "8000:80"
+    volumes:
+      - ./web:/var/www/html
+    depends_on:
+      - db
+
+  db:
+    image: mariadb:10.6
+    container_name: drupal_db3
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: drupal
+      MYSQL_USER: drupal
+      MYSQL_PASSWORD: drupal
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
+
